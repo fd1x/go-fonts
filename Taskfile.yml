@@ -8,12 +8,3 @@ includes:
   go-library-web:
     taskfile: ../tooling/taskfiles/profiles/go-library-web.yml
     flatten: true
-
-tasks:
-  lint:
-    desc: Run all linters
-    cmds:
-      - task: lint-go
-      - task: lint-prose
-      - task: lint-css
-      - task: lint-js
