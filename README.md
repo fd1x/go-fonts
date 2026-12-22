@@ -31,6 +31,10 @@
 - golangci-lint `v2.16.0` or [newer](https://golangci-lint.run/welcome/install/), for `task lint`.
 - govulncheck `v1.11.0` or [newer](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck), for `task lint`.
 - Vale `v3.32.0` or [newer](https://vale.sh/docs/install), for `task lint`.
+- markdownlint-cli `v0.50.1` or [newer](https://github.com/igorshubovych/markdownlint-cli), for `task lint`.
+- yamllint `v1.38.0` or [newer](https://github.com/adrienverge/yamllint), for `task lint`.
+- shellcheck `v0.12.0` or [newer](https://github.com/koalaman/shellcheck#installing), for `task lint`.
+- Node.js `v26.15.0` or [newer](https://nodejs.org/en/download), for `task lint`, which installs stylelint and ESLint into `tooling`.
 - Semgrep `v1.189.0` or [newer](https://semgrep.dev/docs/getting-started/quickstart), for `task semgrep`.
 
 ## Usage
