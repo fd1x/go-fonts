@@ -8,3 +8,27 @@ includes:
   go-library-web:
     taskfile: ../tooling/taskfiles/profiles/go-library-web.yml
     flatten: true
+    # The repo's own lint replaces the profile's, to add markdownlint, yamllint and the shell lint.
+    excludes: [lint]
+  markdown:
+    taskfile: ../tooling/taskfiles/markdown.yml
+    flatten: true
+  shell:
+    taskfile: ../tooling/taskfiles/shell.yml
+    flatten: true
+  yaml:
+    taskfile: ../tooling/taskfiles/yaml.yml
+    flatten: true
+
+tasks:
+  lint:
+    desc: Run every linter CI runs
+    dir: '{{.ROOT_DIR}}'
+    cmds:
+      - task: lint-go
+      - task: lint-prose
+      - task: lint-css
+      - task: lint-js
+      - task: lint-markdown
+      - task: lint-yaml
+      - task: lint-shell
