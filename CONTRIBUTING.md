@@ -18,7 +18,7 @@ this one:
 ```shell
 git clone https://github.com/fd1x/tooling.git ../tooling
 task test    # go test -race -count=1 ./...
-task lint    # gofmt, golangci-lint against the shared config, govulncheck
+task lint    # gofmt, golangci-lint against the shared config, govulncheck, then Vale, markdownlint, yamllint, shellcheck, ESLint and stylelint
 ```
 
 Without access to `tooling`, run the test command directly — this is exactly
